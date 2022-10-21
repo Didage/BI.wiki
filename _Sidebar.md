@@ -1,5 +1,5 @@
 Menú
 ------------
-[Home](wiki)
+[Home](home)
 ------------
 [Presentación](presentación)
