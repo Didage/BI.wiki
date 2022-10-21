@@ -6,3 +6,5 @@ Menú
 ------------
 [Video](Video)
 ------------
+[Reporte](Reporte)
+------------
